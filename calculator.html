@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="DAY4.css">
+    <title>CALCULTOR</title>
+</head>
+<body class="body">
+    <h2 class = "t1">Simple Calculator</h2>
+    <form class="calculator" action="/" method="POST">
+        <section class="operation">
+            <input type="number" class="ip1" name="num1" placeholder="Enter first number" required> <br>
+            <br>
+            <input type="number" class="ip1" name="num2" placeholder="Enter second number" required><br>
+            <br>
+            <input type="radio" name="operation" value="add" required> ADDITION <br>
+            <input type="radio" name="operation" value="subtract"> SUBTRACTION <br>
+            <input type="radio" name="operation" value="multiply"> MULTIPLICATION <br>
+            <input type="radio" name="operation" value="divide"> DIVISION <br>
+        </section>
+        <br>
+        <section class="buttons">
+            <button type="submit" class="calculate">Calculate</button>
+            <button type="reset" class="reset">Reset</button>
+        </section>
+        <section class="result">
+            <h3>Result</h3>
+            <input type="text" class="result-box" value="{{ result }}" placeholder="Result will be displayed here" disabled>
+        </section>
+    </form>
+    
+    
+</body>
+</html>
+
